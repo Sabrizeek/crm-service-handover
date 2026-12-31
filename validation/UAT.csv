@@ -1,0 +1,9 @@
+Test ID,Scenario,Test input,Expected outcome,Requirement,Story,Status,Actual result,Evidence,Tester,Date
+CRM-UAT-01,Create enquiry,Valid contact and source,Unique lead ID and capture time saved,CRM-FR-01,CRM-US-01,Not run,,,,
+CRM-UAT-02,Duplicate warning,Existing customer email,Duplicate warning appears before save,CRM-FR-02,CRM-US-02,Not run,,,,
+CRM-UAT-03,Set owner,Assign lead to active agent,Owner visible; history updated,CRM-FR-03,CRM-US-03,Not run,,,,
+CRM-UAT-04,Record stage,Move Qualified to Proposal,Stage updated with actor and time,CRM-FR-04,Direct validation,Not run,,,,
+CRM-UAT-05,Schedule follow-up,Save next action for tomorrow,Task appears for lead owner,CRM-FR-05,CRM-US-04,Not run,,,,
+CRM-UAT-06,Escalate overdue,Incomplete action with past due date,Overdue queue shows owner and age,CRM-FR-06,CRM-US-05,Not run,,,,
+CRM-UAT-07,Handover control,Won lead awaiting acknowledgement,Handover remains pending until service acknowledges,CRM-FR-07,CRM-US-06,Not run,,,,
+CRM-UAT-08,Manager report,Apply date range filter,Stage and overdue counts reflect selected period,CRM-FR-08,Direct validation,Not run,,,,
